@@ -1,0 +1,35 @@
+#play-1 {
+    top: 35.5%;
+    left: 10.5%;
+}
+
+#play-2 {
+    top: 35.5%;
+    left: 32%;
+}
+
+#play-3 {
+    top: 35.5%;
+    left: 53.5%; 
+}
+
+#play-4 {
+    top: 35.5%;
+    left: 75%;
+}
+-------------------------
+
+<div class="icon">
+        <a href="https://github.com/Bielfer12" target="_blank">
+            <ion-icon name="logo-github"></ion-icon>
+        </a>
+        <a href="" target="_blank">
+            <ion-icon name="logo-instagram"></ion-icon>
+        </a>
+        <a href="https://www.linkedin.com/in/gabriel-fernandes-56416b262/" target="_blank">
+            <ion-icon name="logo-linkedin"></ion-icon>
+        </a>
+        <a href="" target="_blank">
+            <ion-icon name="logo-twitter"></ion-icon>
+        </a>
+    </div>

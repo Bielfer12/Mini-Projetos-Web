@@ -1,0 +1,1030 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap');
+
+:root {
+    --back-dark: #151515;
+    --back-photo: #242424;
+    --leter-white: #FFFFFF;
+    --sub-cian:#00FFFF;
+    --font: "Space Grotesk", sans-serif;
+
+}
+
+body{
+    background: var(--back-dark);
+    margin: 0;
+}
+
+.home {
+    display: flex;
+    flex-direction: row;
+    color: var(--leter-white);
+    font-family: var(--font);
+    justify-content: space-between;
+    position: relative;
+    height: 62.5rem;
+}
+
+.right-home {
+    background: var(--back-photo);
+    margin: 0 10rem 0 0;
+    position: absolute;
+    right: 0.2%;
+}
+
+#title2 {
+        display: none;
+}
+
+#profile{
+    width: 100%;
+    height:  43.75rem;
+    margin: 6.25rem 0 0 0;
+}
+
+.icon {
+    display: flex;
+    justify-content: flex-end;
+    margin: 2.5rem 1.875rem 0 0;
+    gap: 1.25rem;
+    font-size: 2.5rem;
+}
+
+.icon a{
+    color: var(--leter-white);
+}
+
+/* LEFT HOME */
+
+.left-home{
+    position: absolute;
+    overflow: hidden;
+    left: 7%;
+}
+
+#title {
+    margin: 2.5rem 0 0 0.3125rem;
+}
+
+.info {
+    display: flex;
+    flex-direction: column;
+    margin-top: 0.125rem;
+}
+
+#description {
+    font-size: 850%;
+    margin-bottom: 5%;
+}
+
+.info u{
+    text-decoration-color: var(--sub-cian);
+}
+
+#subdesc {
+    font-size: 150%;
+    margin: 0 0 0.5% 0;
+}
+
+#callme {
+    display: flex;
+    justify-content: center;
+    width: 9%;
+    font-family:var(--sub-cian); 
+    align-items: center;
+    font-weight:400;
+    margin: 5% 0 0.5% 0;; 
+    font-size: 1rem;
+    border-bottom: 0.125rem solid aqua; 
+    padding-bottom: 0.5rem;
+    cursor: pointer;
+    border-radius: 0.125rem;
+}
+
+#callme:hover {
+    background: rgba(255, 255, 255, 0.2);
+}
+
+.stuffs {
+    font-family: var(--font);
+}
+
+.stuffs hr {
+    width: 90%;
+}
+
+.col-1 {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); 
+    gap: 18.75rem;
+    margin: 0 6.25rem 2.5rem 12.5rem;
+}
+
+.col-2 {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); 
+    gap: 18.75rem;
+    margin: 0 6.25rem 2.5rem 12.5rem;
+}
+
+.skill h1 {
+    font-size: 400%; 
+    margin-bottom: 0.5rem;
+    color: #FFFFFF;
+}
+
+.skill p {
+    color: #919191; /* Cor cinza para a experiência */
+    font-size: 1.1rem;
+}
+
+.project-head{
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    font-family: var(--font);
+    align-items: center;
+    justify-content: center;
+    gap: 50%;
+}
+
+.project-head h1{
+    font-size: 600%;
+    color: var(--leter-white);
+    margin: 0;
+}
+
+#callme-2{
+    display: flex;
+    font-family:var(--sub-cian); 
+    align-items: center;
+    height: 100%;
+    margin: 0;
+    font-size: 1rem;
+    border-bottom: 0.125rem solid aqua; 
+    color: var(--leter-white);
+    padding-bottom: 0.5rem;
+    cursor: pointer;
+    border-radius: 0.125rem;
+}
+
+#callme-2:hover {
+    background: rgba(255, 255, 255, 0.2);
+}
+
+.real-projects {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: var(--leter-white);
+    margin: 6.25rem 0 0 0;
+}
+
+.lin-01 {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); 
+    gap: 2.5rem;
+    width: 70%;
+    height: 70%;
+}
+
+.lin-02 {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); 
+    gap: 2.5rem;
+    width: 70%;
+    height: 70%;
+}
+
+.projects h2 {
+    font-size: 200%;
+    margin: 0;
+}
+
+.projects img {
+    width: 100%;
+    height: 70%;
+}
+
+.projects a {
+    color: var(--leter-white);
+    text-decoration: none;
+}
+
+.skill-info {
+    display: flex;
+    flex-direction: row;
+}
+
+.skill-info {
+  display: flex;        
+  flex-direction: row;  
+  gap: 1.25rem;            
+  align-items: center;  
+}
+
+/* FOOTER */
+
+footer {
+    background:var(--back-photo);
+    width: 100%;
+    height: 80%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-family: var(--font);
+    color: var(--leter-white)
+}
+
+footer hr {
+    width: 79%;
+}
+
+.infos-footer {
+    margin: 0 10.625rem 0 12.5rem;
+}
+
+.infos-footer h1{
+    font-size: 700%;
+    margin: 0;
+}
+
+.infos-footer p{
+    font-size: 140%;
+}
+
+.top-footer {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); 
+    align-items: center;
+    margin-bottom: 3.125rem;
+}
+
+.send-email {
+    display: flex;
+    flex-direction: column;
+    width: 60%;
+    margin: 6.25rem 0 0 12.5rem;
+}
+
+
+#name {
+    background-color: transparent;
+    border-radius: 0;
+    border: none;
+    outline: none;
+    font-family: var(--font);
+    font-size: 130%;
+    color: var(--leter-white);
+    border-bottom: 0.0625rem solid var(--sub-cian);
+    margin: 0.625rem;
+    padding: 6.25rem 0.625rem 1.25rem 1.25rem;
+    resize: none;
+    overflow: hidden;
+    text-transform: uppercase;
+}
+
+#email {
+    background-color: transparent;
+    border-radius: 0;
+    border: none;
+    outline: none;
+    font-family: var(--font);
+    font-size: 130%;
+    color: var(--leter-white);
+    border-bottom: 0.0625rem solid var(--sub-cian);
+    margin: 0.625rem;
+    padding: 0.625rem 0.625rem 1.25rem 1.25rem;
+    resize: none;
+    overflow: hidden;
+    text-transform: uppercase;
+}
+
+#mensage {
+    background-color: transparent;
+    border-radius: 0;
+    border: none;
+    outline: none;
+    font-family: var(--font);
+    font-size: 130%;
+    color: var(--leter-white);
+    border-bottom: 0.0625rem solid var(--sub-cian);
+    margin: 0.625rem;
+    padding: 0.625rem 0.625rem 8.75rem 1.25rem;
+    resize: none;
+    overflow: hidden;
+    text-transform: uppercase;
+}
+
+#callme-3 {
+    width: 23%;
+    display: flex;
+    font-family:var(--sub-cian); 
+    align-items: center;
+    height: 100%;
+    margin: 2.5rem 0.625rem 0.625rem 73%;
+    font-size: 130%;
+    border-bottom: 0.125rem solid aqua; 
+    color: var(--leter-white);
+    padding-bottom: 0.5rem;
+    cursor: pointer;
+    border-radius: 0.125rem;
+}
+
+#callme-3:hover {
+    background: rgba(255, 255, 255, 0.2);
+}
+
+.final {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    width: 79%;
+}
+
+.final h1 {
+    font-size: 200%;
+    margin: 1.3375rem 0 1.25rem 1.25rem;
+}
+
+.icon-2 {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    margin: 1.3375rem 1.25rem 1.25rem 0;
+    gap: 1.25rem;
+    font-size: 2.5rem;
+}
+
+.icon-2 a{
+    color: var(--leter-white);
+}
+
+/* TABLETES E LAPTOPS */
+@media (max-width: 1024px) {
+
+    .home {
+        height: 45.5rem;
+    }
+
+    .right-home {
+        margin: 0 10rem 0 0;
+        right: -15.6%;
+        width: 40%;
+        height: 70%;
+    }
+
+    #title2 {
+        display: none;
+    }
+
+    #profile{
+        width: 100%;
+        height:  100%;
+        margin: 1.25rem 0 0 0;
+    }   
+
+    .left-home{
+        left: 7%;
+        width: 70%;
+    }
+
+    #title {
+        margin: 2.5rem 0 0 0.3125rem;
+    }
+
+    .info {
+        margin-top: 5rem;
+    }
+
+    #description {
+        font-size: 400%;
+        margin-bottom: 5%;
+    }
+
+    #subdesc {
+        font-size: 150%;
+        margin: 0 0 0.5% 0;
+        font-size: 140%;
+    }
+
+    #callme {
+        width: 20%;
+        font-weight:400;
+        margin: 5% 0 0.5% 0;; 
+        font-size: 1.5rem;
+        border-bottom: 0.125rem solid aqua; 
+        padding-bottom: 0.5rem;
+        border-radius: 0.125rem;
+    }
+
+    #callme:active, 
+    #callme-2:active, 
+    #callme-3:active {
+        filter: brightness(0.7); 
+        transform: scale(0.98); 
+        transition: filter 0.1s ease; 
+    }
+
+    .stuffs hr {
+        width: 80%;
+        margin: 0 0 0 10%;
+    }
+
+    .col-1 {
+        gap: 10.75rem;
+        margin: 0 6.25rem 2.5rem 7.5rem;
+    }
+
+    .col-2 {
+        gap: 9rem;
+        margin: 0 6.25rem 2.5rem 7.5rem;
+    }
+
+    .skill h1 {
+        margin-bottom: 0.5rem;
+    }
+
+    .skill p {
+        width: 120%;
+        font-size: 1.1rem;
+    }
+
+    .project-head{
+        width: 100%;
+        gap: 20%;
+    }
+
+    .project-head h1{
+        font-size: 600%;
+        color: var(--leter-white);
+        
+    }
+
+    #callme-2{
+        height: 100%;
+        margin: 0;
+        font-size: 1rem;
+        padding-bottom: 0.5rem;
+        border-radius: 0.125rem;
+    }
+
+    .projects {
+        margin-bottom: 5rem;
+    }
+
+    footer {
+        width: 100%;
+        height: 50%;
+    }
+
+    .infos-footer {
+        margin: 0 10.625rem 0 12.5rem;
+    }
+
+    .infos-footer h1{
+        font-size: 700%;
+        margin: 0;
+    }
+
+    .infos-footer p{
+        font-size: 140%;
+    }
+
+    .top-footer {
+        display: flex;
+        flex-direction: column; 
+        align-items: center;
+        margin-top: 3.125rem;
+    }
+
+    .send-email {
+        display: flex;
+        flex-direction: column;
+        width: 60%;
+        margin: 0;
+    }
+
+    #name {
+        padding-top: 10px;
+    }
+
+    #callme-3 {
+        width: 20%;
+    }
+
+}
+
+/* CELULARES GRANDES E TABLETS EM PÉ*/
+@media (max-width: 768px) {
+
+    body {
+        background: var(--back-photo);
+    }
+
+   .home {
+        height: 75.5rem;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        left: -30%;
+        top: 15%;
+    }
+
+    .right-home {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        margin: 0 11rem 0 0;
+        right: -35.4%;
+        width: 55%;
+        height: 50%;
+        background-color: rgba(255, 255, 255, 0.3);
+        
+    }
+
+    .icon {
+        display: flex;
+        justify-content: flex-end;
+        margin: 1rem 1rem 1rem 1rem;
+        gap: 1.25rem;
+        font-size: 2.5rem;
+    }
+
+    #title2 {
+        margin: 1rem;
+        display: block;
+    }
+
+    #profile{
+        width: 100%;
+        height:  100%;
+        margin: 0 0 0 0;
+    }   
+
+    #title {
+        display: none;
+    }
+
+    .left-home{
+        top: 55%;    
+        left: 34%;
+        width: 70%;
+        display: flex;
+        flex-direction: column;   
+        align-items: center;      
+        justify-content: center;  
+        text-align: center;       
+    
+        width: 100%;              
+        margin: 0 auto;
+    }
+
+    #title {
+        margin: 2.5rem 0 0 0.3125rem;
+    }
+
+    .info {
+        margin-top: 5rem;
+    }
+
+    #description {
+        font-size: 350%;
+        margin-bottom: 5%;
+        margin-top: 0;
+    }
+
+    #subdesc {
+        margin: 0 0 0.5% 0;
+        font-size: 100%;
+    }
+
+    #callme {
+        width: 20%;
+        font-weight:400;
+        margin: 5% 0 0.5% 0;; 
+        font-size: 1.0rem;
+        border-bottom: 0.125rem solid aqua; 
+        padding-bottom: 0.5rem;
+        border-radius: 0.125rem;
+        margin-left: 12rem;
+        
+    }
+
+    #callme:active, 
+    #callme-2:active, 
+    #callme-3:active {
+        filter: brightness(0.7); 
+        transform: scale(0.98); 
+        transition: filter 0.1s ease; 
+    }
+
+    .stuffs hr {
+        width: 87%;
+        margin: 0 0 0 10%;
+    }
+
+    .col-1 {
+        display: grid;
+        
+        grid-template-columns: repeat(3, 1fr); 
+        gap: 8.75rem;
+        margin: 0 3.25rem 2.5rem 6.5rem;
+    }
+
+    .col-2 {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr); 
+        gap: 6.75rem;
+        margin: 0 3.25rem 2.5rem 6.5rem;
+    }
+
+    .skill h1 {
+        font-size: 400%; 
+        margin-bottom: 0.5rem;
+        color: #FFFFFF;
+    }
+
+    .skill p {
+        color: #919191; /* Cor cinza para a experiência */
+        font-size: 1.1rem;
+    }
+
+    .skill h1 {
+        font-size: 300%;
+        margin-bottom: 0.5rem;
+    }
+
+    .skill p {
+        width: 120%;
+        font-size: 1.1rem;
+    }
+
+    .project-head{
+        width: 100%;
+        gap: 20%;
+    }
+
+    .project-head h1{
+        font-size: 500%;
+        color: var(--leter-white);
+        margin-left: 4rem;
+
+    }
+
+    #callme-2{
+        height: 100%;
+        margin: 0;
+        font-size: 2rem;
+        padding-bottom: 0.5rem;
+        border-radius: 0.125rem;
+    }
+
+    .real-projects {
+        margin-top: 4rem;
+        margin-left: 3rem;
+    }
+
+    .projects {
+        margin-bottom:0 ;
+    }
+
+    .lin-01 {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .lin-02 {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .lin-02 img {
+        height: 50%;
+    }
+
+    footer {
+        width: 100%;
+        height: 50%;
+        background: var(--back-photo);
+    }
+
+    .top-footer {
+        margin-left: 2rem;
+    }
+
+    .infos-footer {
+        margin: 0 10.625rem 0 12.5rem;
+    }
+
+    .infos-footer h1{
+        font-size: 700%;
+        margin: 0;
+    }
+
+    .infos-footer p{
+        font-size: 140%;
+    }
+
+    .top-footer {
+        display: flex;
+        flex-direction: column; 
+        align-items: center;
+        margin-top: 3.125rem;
+    }
+
+    .send-email {
+        display: flex;
+        flex-direction: column;
+        width: 60%;
+        margin: 0;
+    }
+
+    #name {
+        padding-top: 10px;
+    }
+
+    #callme-3 {
+        width: 26%;
+    }
+
+    footer hr{
+       margin-left: 7rem; 
+    }
+
+    .final {
+        margin-left: 4rem;
+    }
+
+    .icon-2 {
+
+    }
+}
+
+/* CELULARES PEQUENOS */
+@media (max-width: 480px) {
+    body {
+        background: var(--back-photo);
+    }
+
+   .home {
+        height: 40.5rem;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        left: -30%;
+        top: 15%;
+    }
+
+    .right-home {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        margin: 0 11rem 0 0;
+        right: -30.4%;
+        width: 45%;
+        height: 60%;
+        background-color: rgba(255, 255, 255, 0.3);
+        
+    }
+
+    .icon {
+        display: flex;
+        font-size: 1.5rem;
+        justify-content: flex-end;
+        margin: 1rem 1rem 0.5rem 1rem;
+        gap: 1.25rem;
+    }
+
+    #title2 {
+        margin: 0.5rem;
+        font-size: 1.5rem;
+        display: block;
+    }
+
+    #profile{
+        width: 100%;
+        height:  80%;
+        margin: 0 0 0 0;
+    }   
+
+    #title {
+        display: none;
+    }
+
+    .left-home{
+        top: 50%;    
+        left: 20%;
+        width: 70%;
+        display: flex;
+        flex-direction: column;   
+        align-items: center;      
+        justify-content: center;  
+        text-align: center;       
+    
+        width: 100%;              
+        margin: 0 auto;
+    }
+
+    #title {
+        margin: 2.5rem 0 0 0.3125rem;
+    }
+
+    .info {
+        margin-top: 5rem;
+    }
+
+    #description {
+        font-size: 200%;
+        margin-bottom: 5%;
+        margin-top: 0;
+    }
+
+    #subdesc {
+        margin: 0 0 0.5% 0;
+        font-size: 70%;
+    }
+
+    #callme {
+        width: 35%;
+        font-weight:400;
+        margin: 5% 0 0.5% 0; 
+        font-size: 1.0rem;
+        border-bottom: 0.125rem solid aqua; 
+        padding-bottom: 0.5rem;
+        border-radius: 0.125rem;
+        margin-left: 6rem;
+        
+    }
+
+    #callme:active, 
+    #callme-2:active, 
+    #callme-3:active {
+        filter: brightness(0.7); 
+        transform: scale(0.98); 
+        transition: filter 0.1s ease; 
+    }
+
+    .stuffs hr {
+        width: 57%;
+        margin: 0 0 0 10%;
+    }
+
+    .col-1 {
+        display: flex;
+        flex-direction: column;
+        gap: 0;
+    }
+
+    .col-2 {
+        display: flex;
+        flex-direction: column;
+        gap: 0;
+    }
+
+    #figma,#html,#css,#js {
+        margin-top: 2rem;
+    }
+
+    #advpl {
+        margin-top: 0;
+    }
+    
+    .skill h1 {
+        font-size: 300%;
+        margin: 0 0 0.5rem 0;
+        gap: 0;
+    }
+
+    .skill p {
+        width: 120%;
+        font-size: 1.1rem;
+    }
+
+    .project-head{
+        width: 100%;
+        
+    }
+
+    .project-head h1{
+        font-size: 200%;
+        color: var(--leter-white);
+        margin-left: -6rem;
+
+    }
+
+    #callme-2{
+        height: 100%;
+        margin: 0;
+        font-size: 1rem;
+        padding-bottom: 0.5rem;
+        border-radius: 0.125rem;
+    }
+
+    .real-projects {
+        margin-top: 4rem;
+        margin-left: 0;
+    }
+
+    
+
+    .projects {
+        margin-bottom:0 ;
+    }
+
+    .lin-01 {
+        display: flex;
+        flex-direction: column;
+        width: 60%;
+        margin-left: -20%;
+        margin-bottom: 2.5rem;
+    }
+
+    .lin-02 {
+        display: flex;
+        flex-direction: column;
+        width: 60%;
+        margin-left: -20%;
+    }
+
+    .lin-02 img {
+        height: 50%;
+    }
+
+    footer {
+        width: 100%;
+        height: 50%;
+        background: var(--back-photo);
+    }
+
+    .top-footer {
+        margin-left: 2rem;
+    }
+
+    .infos-footer {
+        margin: 0 10.625rem 0 2rem;
+    }
+
+    .infos-footer h1{
+        font-size: 400%;
+        margin: 0;
+    }
+
+    .infos-footer p{
+        font-size: 100%;
+    }
+
+    .top-footer {
+        display: flex;
+        flex-direction: column; 
+        justify-content: center;
+        align-items: center;
+        margin-top: 3.125rem;
+    }
+
+    footer hr{
+        margin-left: 0;
+    }
+
+    .send-email {
+        width: 50%;
+        margin: 0;
+    }
+
+    #name {
+        padding-top: 10px;
+    }
+
+    #callme-3 {
+        width: 26%;
+    }
+
+    footer hr{
+       margin-left: 2rem; 
+       width: 64.5%;
+    }
+
+    .final {
+        width: 30%;
+        margin-left:0;
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-start;
+    }
+
+    .icon-2{
+        display: flex;
+        width: 10%;
+        flex-direction: row;
+        justify-content: flex-start;
+        text-align: start;
+        font-size: 2rem;
+    }
+
+    .final h1 {
+        font-size: 150%;
+        margin-left: 0;
+    }
+
+}

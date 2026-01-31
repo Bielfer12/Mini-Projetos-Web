@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Desafio 01</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <header>
+        <div id="titulo">
+            <h1>MATEMATICANDO</h1>
+        </div>
+    </header>
+<main>
+    <section id="central">
+        <h1>Calculadora</h1> <p class="instrucao">Coloque o número e selecione a operação</p>
+
+        <div class="field-group">
+            <label for="num1">Número 01:</label>
+            <input type="number" id="num1" placeholder="Ex: 10">
+        </div>
+
+        <div class="field-group">
+            <label for="num2">Número 02:</label>
+            <input type="number" id="num2" placeholder="Ex: 5">
+        </div>
+
+        <nav id="operations">
+            <button type="button" id="soma" class="btn-op">+</button>
+            <button type="button" id="menos" class="btn-op">-</button>
+            <button type="button" id="dividi" class="btn-op">/</button>
+            <button type="button" id="multi" class="btn-op">*</button>
+        </nav>
+
+        <button class="btn-primary">Calcular</button>
+        
+        <div class="resultado">
+            Resultado: <span id="result">0</span>
+        </div>
+    </section>
+</main>
+    
+    <script src="./script.js"></script>
+</body>
+</html>

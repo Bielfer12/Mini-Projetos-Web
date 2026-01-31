@@ -1,0 +1,50 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap');
+
+body {
+    background: #3d3d3d;
+    margin: 0;
+    font-family: "Space Grotesk", sans-serif;
+}
+
+header {
+    background: #606060;
+    height: 5vw;
+}
+
+#titulo {
+    height: 5vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#titulo h1{
+    margin: 0;
+}
+
+#central {
+    display: flex;
+    flex-direction: column;
+    gap: 0.45rem;
+    align-items: center;
+    margin: 10rem 47rem 10rem 47rem;
+    padding: 2rem;
+    background: #606060;
+    border-radius: 1rem;   
+}
+
+#central button {
+    font-size: 20px;
+    cursor: pointer;
+}
+
+#operations {
+    margin: 1rem 0 1rem 0;
+}
+
+#operations button:focus {
+    background-color: #3d3d3d; 
+    color: aliceblue;  
+    outline: none;
+    
+}
